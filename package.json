@@ -27,7 +27,7 @@
     "lucide-react": "^1.52.0",
     "maath": "^0.10.8",
     "maplibre-gl": "5.13.0",
-    "motion": "^14.0.0",
+    "motion": "^15.0.1",
     "postprocessing": "^6.39.5",
     "react": "^19.2.8",
     "react-dom": "^19.2.8",
